@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدكتور - متجر الكتب الإلكتروني</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <i class="fas fa-book"></i>
+                <span>الدكتور</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#bestsellers" class="nav-link">الأكثر مبيعاً</a>
+                <a href="#about" class="nav-link">من نحن</a>
+                <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+            </div>
+            <div class="navbar-icons">
+                <a href="#login" class="nav-icon login-btn">
+                    <i class="fas fa-user"></i>
+                    <span>دخول</span>
+                </a>
+                <a href="#register" class="nav-icon register-btn">
+                    <i class="fas fa-user-plus"></i>
+                </a>
+                <a href="#cart" class="nav-icon cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">الدكتور <span class="highlight">.استور</span></h1>
+                <p class="hero-subtitle">#كتبك • #بيتك • #راحتك</p>
+                <p class="hero-description">سهولة في التصفح، تنوع في الخيارات، وسرعة في التوصيل</p>
+                <button class="cta-btn">انضم إلينا الآن</button>
+            </div>
+            <div class="hero-image">
+                <div class="book-illustration">
+                    <i class="fas fa-book-open"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <section class="featured-books" id="bestsellers">
+        <div class="section-header">
+            <h2>الكتب الأكثر مبيعاً</h2>
+            <p>اختر من أفضل الكتب المختارة</p>
+        </div>
+        <div class="books-container" id="booksGrid">
+            <!-- Books will be loaded here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers-section">
+        <div class="section-header">
+            <h2>العروضات الحصرية</h2>
+        </div>
+        <div class="offers-container">
+            <div class="offer-card">
+                <div class="offer-badge">خصم 30%</div>
+                <h3>روايات عالمية</h3>
+                <p>أفضل الروايات العالمية بأسعار مميزة</p>
+            </div>
+            <div class="offer-card">
+                <div class="offer-badge">خصم 25%</div>
+                <h3>كتب تنمية ذاتية</h3>
+                <p>طور مهاراتك مع أحدث الكتب</p>
+            </div>
+            <div class="offer-card">
+                <div class="offer-badge">خصم 20%</div>
+                <h3>كتب تاريخية</h3>
+                <p>اكتشف التاريخ بطريقة جديدة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Section -->
+    <section class="browse-section">
+        <div class="section-header">
+            <h2>تصفح حسب الفئة</h2>
+        </div>
+        <div class="categories-container">
+            <div class="category-card">
+                <i class="fas fa-heart"></i>
+                <h3>روايات</h3>
+                <p>أفضل الروايات العربية والعالمية</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-lightbulb"></i>
+                <h3>تنمية ذاتية</h3>
+                <p>كتب لتطوير نفسك ومهاراتك</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-book"></i>
+                <h3>أكاديمي</h3>
+                <p>كتب دراسية وأكاديمية</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-globe"></i>
+                <h3>تاريخ وثقافة</h3>
+                <p>كتب التاريخ والثقافة الإنسانية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>من نحن؟</h2>
+                <p>كتابك هو منصة عربية متخصصة في بيع الكتب الإلكترونية والورقية. نسعى لجعل القراءة متاحة للجميع بأسعار مناسبة وجودة عالية.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>ملايين الكتب المتاحة</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>توصيل سريع وآمن</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>أسعار منافسة</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>خدمة عملاء متميزة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="section-header">
+            <h2>الأسئلة الشائعة</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>كيف يمكنني تقديم طلب؟</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>يمكنك تصفح الكتب المتاحة واختيار ما تشاء، ثم إضافتها إلى سلة المشتريات والتعامل مع الدفع بسهولة.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>هل هناك رسوم توصيل؟</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>التوصيل مجاني للطلبات فوق 100 ريال. للطلبات الأقل تكون رسوم التوصيل 15 ريال فقط.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>ما الطرق المتاحة للدفع؟</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>نقبل جميع طرق الدفع: بطاقات الائتمان، التحويل البنكي، والدفع عند الاستلام.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>هل يمكنني استرجاع الكتاب؟</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>نعم، يمكن استرجاع الكتاب خلال 14 يوم من التسليم إذا كان بحالة جديدة لم تفتح أختامه.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <h2>اشترك في النشرة البريدية</h2>
+            <p>احصل على أحدث العروضات والكتب الجديدة</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>عن كتابك</h4>
+                <ul>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#careers">الوظائف</a></li>
+                    <li><a href="#blog">المدونة</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>المساعدة</h4>
+                <ul>
+                    <li><a href="#faq">الأسئلة الشائعة</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                    <li><a href="#returns">سياسة الاسترجاع</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>متابعنا</h4>
+                <div class="social-links">
+                    <a href="#facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 الدكتور. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>تسجيل الدخول</h2>
+            <form class="login-form">
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <input type="password" placeholder="كلمة المرور" required>
+                <button type="submit">دخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal">
+            <span class="close">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">السلة فارغة</p>
+            </div>
+            <div class="cart-total">
+                <strong>الإجمالي: <span id="totalPrice">0</span> ريال</strong>
+            </div>
+            <button class="checkout-btn">متابعة الشراء</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
